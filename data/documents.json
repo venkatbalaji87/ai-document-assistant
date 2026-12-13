@@ -1,0 +1,39 @@
+
+[
+  {
+    "id": "DOC001",
+    "title": "JavaScript Fundamentals",
+    "category": "JavaScript",
+    "content": "JavaScript is a programming language used to create interactive web applications. It supports variables, functions, objects, arrays, promises and asynchronous programming. JavaScript can run in browsers and on servers using Node.js."
+  },
+  {
+    "id": "DOC002",
+    "title": "React Introduction",
+    "category": "React",
+    "content": "React is a JavaScript library used to build user interfaces. React applications are developed using reusable components. Components allow developers to divide an application into smaller independent parts."
+  },
+  {
+    "id": "DOC003",
+    "title": "React useState Hook",
+    "category": "React",
+    "content": "The useState hook allows functional components to manage state. It returns the current state value and a function to update that value. When the state changes, React schedules a re-render of the component."
+  },
+  {
+    "id": "DOC004",
+    "title": "React useEffect Hook",
+    "category": "React",
+    "content": "The useEffect hook synchronizes a React component with external systems. It is commonly used for subscriptions, timers, network connections and browser APIs. An effect can return a cleanup function."
+  },
+  {
+    "id": "DOC005",
+    "title": "Node.js Fundamentals",
+    "category": "Node.js",
+    "content": "Node.js is a JavaScript runtime that allows JavaScript code to execute outside the browser. It is commonly used for backend development, REST APIs, server-side applications and asynchronous operations."
+  },
+  {
+    "id": "DOC006",
+    "title": "PostgreSQL Introduction",
+    "category": "Database",
+    "content": "PostgreSQL is an open-source relational database management system. It supports SQL queries, transactions, indexes, JSON data and relational database operations."
+  }
+]
